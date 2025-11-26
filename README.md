@@ -1,2 +1,4 @@
-# Superstore-Sales-Analysis
-Completed a Full Sales Analytics Project using Excel &amp; Power BI!  Happy to share my latest end-to-end data analytics project where I analyzed the Superstore Sales Dataset to uncover business insights and trends.
+Superstore Sales Analysis — Excel & Power BI Project
+
+This project provides a complete end-to-end analysis of the Superstore Sales Dataset using Excel and Power BI.
+The objective is to identify sales trends, regional performance, customer behavior, and profitability insights to support data-driven decision making.
